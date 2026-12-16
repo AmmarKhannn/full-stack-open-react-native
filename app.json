@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "Rate Repository App",
@@ -6,15 +7,18 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#24292e"
     },
+
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.fullstackopen.raterepositoryapp"
     },
+
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
@@ -22,15 +26,19 @@
       },
       "package": "com.fullstackopen.raterepositoryapp"
     },
+
     "web": {
       "favicon": "./assets/favicon.png"
     },
+
     "plugins": [
       "expo-updates"
     ],
+
     "runtimeVersion": {
-      "policy": "appVersion"
+      "policy": "sdkVersion"
     },
+
     "extra": {
       "env": "development",
       "apolloUri": "https://rate-repository-api-2.ext.ocp-prod-0.k8s.it.helsinki.fi/graphql",
@@ -38,7 +46,9 @@
         "projectId": "276b67fa-0899-4e12-9e06-b223338d5cc5"
       }
     },
+
     "owner": "ammarkhan0324s-team",
+
     "updates": {
       "url": "https://u.expo.dev/276b67fa-0899-4e12-9e06-b223338d5cc5"
     }
