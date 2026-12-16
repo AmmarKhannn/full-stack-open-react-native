@@ -38,6 +38,9 @@
         "projectId": "276b67fa-0899-4e12-9e06-b223338d5cc5"
       }
     },
-    "owner": "ammarkhan0324s-team"
+    "owner": "ammarkhan0324s-team",
+    "updates": {
+      "url": "https://u.expo.dev/276b67fa-0899-4e12-9e06-b223338d5cc5"
+    }
   }
 }
